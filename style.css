@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #131313;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+    background-color: #282828;
+    padding: 40px;
+    border-radius: 8px;
+    width: 40%;
+    margin: 10px;
+}
+
+h2 {
+    margin-top: 0px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+button {
+    width: 100%;
+    max-width: 300px;
+    margin: 10px 0;
+    background-color: #282828;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0px 0px 10px rgba(194, 73, 73, 0.7);
+    font-size: 16px;
+}
+
+#password,
+#decryptPassword {
+    width: calc(100% - 40px);
+    max-width: 300px;
+    margin: 10px 0;
+    background-color: #282828;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: text;
+    box-shadow: 0px 0px 10px rgba(194, 73, 73, 0.7);
+    font-size: 16px;
+    overflow-x: scroll;
+}
